@@ -182,12 +182,16 @@ export default function AboutUsPage() {
 
 
         {/* Bagian discover */}
-        <section className="py-20 px-6">
+        <section className="py-20 px-6 bg-gradient-to-b from-red-200 via-orange-200 to-yellow-100">
           <div className="max-w-6xl mx-auto">
 
-            <h2 className="text-3xl font-bold text-center mb-12">
+            <h2 className="text-4xl font-bold text-center mb-8">
               Discover the vibrant world of 8EH Radio ITB
             </h2>
+
+            <p className="text-center max-w-4xl text-black-600 text-lg mx-auto mb-12">
+              Dari konten kreatif hingga siaran interaktif, temukan berbagai program menarik yang kami tawarkan.
+            </p>
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
 
@@ -197,12 +201,19 @@ export default function AboutUsPage() {
                   return (
                     <div
                       key={card.num}
-                      className="p-8 rounded-2xl border-gray-200 hover:-translate-y-3 hover:shadow-xl transition-all duration-300"
+                      className="p-8 rounded-3xl border-orange-100 bg-gradient-to-br from-orange-50 via-amber-50 to-yellow-100
+                      hover:-translate-y-3 hover:shadow-xl transition-all duration-300"
                     >
-                      <Icon className="w-10 h-10 mb-6 text-orange-500" />
-                      <h3 className="text-xl font-bold mb-3">
+                      <div className="flex items-center gap-4 mb-6">
+                        <div className="bg-gradient-to-br from-orange-600 to-yellow-500 p-4 rounded-full shadow-md">
+                          <Icon className="w-7 h-7 text-white" />
+                        </div>
+                      
+                      <h3 className="text-xl font-bold text-black-900">
                         {card.title}
                       </h3>
+                    </div> 
+
 
                       <p className="text-base text-gray-600 leading-relaxed">
                         {card.description}
