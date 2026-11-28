@@ -1,6 +1,6 @@
 import Navbar from "@/app/components/Navbar";
 import FooterSection from "@/app/components/FooterSection";
-import HeroPrograms from "@/app/components/programs/HeroPrograms"
+import HeroPrograms from "@/app/components/Programs/HeroPrograms";
 import OurPrograms from "@/app/components/programs/OurPrograms";
 
 export default function ProgramsPage() {
@@ -12,101 +12,220 @@ export default function ProgramsPage() {
         <HeroPrograms />
       </section>
 
-      <section className="our-programs">
+      <section id="our-programs" className="our-programs">
         <OurPrograms />
       </section>
 
       <section className="Youtube-Programs">
-        <section className="relative overflow-hidden bg-[#FFFDFB] px-6 py-16 md:px-16">
-          {/* Bulatan warna pudar di latar belakang */}
-          <div className="absolute -left-20 top-1/2 h-72 w-72 -translate-y-1/2 rounded-full bg-red-200/50 blur-3xl" />
-          <div className="absolute -bottom-16 right-10 h-72 w-72 rounded-full bg-amber-200/60 blur-3xl" />
+        <style>{`
+          .youtube-programs-content {
+            position: relative;
+            overflow: hidden;
+            background: #FFFDFB;
+            padding: 4rem 1.5rem;
+          }
 
-          {/* Gambar mikrofon pojok kanan atas */}
-          <img
-            src="/mic-decoration.png"
-            alt="Mikrofon"
-            className="absolute right-4 top-4 hidden w-36 md:block"
-          />
+          .youtube-programs-glow {
+            position: absolute;
+            width: 18rem;
+            height: 18rem;
+            border-radius: 9999px;
+            filter: blur(64px);
+          }
 
-          <div className="relative mx-auto max-w-6xl">
-            {/* Bagian Judul dan Tombol Panah */}
-            <div className="mb-8 flex items-end justify-between md:pr-32">
-              <h2 className="font-serif text-3xl text-neutral-900 md:text-5xl">
+          .youtube-programs-glow-left {
+            left: -5rem;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgb(254 202 202 / 50%);
+          }
+
+          .youtube-programs-glow-right {
+            right: 2.5rem;
+            bottom: -4rem;
+            background: rgb(253 230 138 / 60%);
+          }
+
+          .youtube-programs-container {
+            position: relative;
+            max-width: 72rem;
+            margin: 0 auto;
+          }
+
+          .youtube-programs-header {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            margin-bottom: 2rem;
+          }
+
+          .youtube-programs-title {
+            margin: 0;
+            color: #171717;
+            font-family: var(--font-instrument-serif), serif;
+            font-size: 3rem;
+            font-weight: 400;
+            line-height: 2.25rem;
+          }
+
+          .youtube-programs-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 1.5rem;
+            padding: 1.5rem;
+            border-radius: 1.5rem;
+            background: linear-gradient(to bottom, #FFFDF9, #FDEFC6);
+            box-shadow: 0 1px 2px rgb(0 0 0 / 5%);
+          }
+
+          .youtube-programs-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+          }
+
+          .youtube-programs-thumbnail {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            margin-bottom: 1rem;
+            border-radius: 18px;
+            object-fit: cover;
+            transition: all 0.21s ease-in-out;
+          }
+          
+          .youtube-programs-thumbnail:hover {
+            transform: scale(1.05); 
+            cursor: pointer;
+          }
+
+          .youtube-programs-card-title {
+            margin: 0 0 0.75rem;
+            color: #262626;
+            font-size: 1rem;
+            font-weight: 500;
+            line-height: 1.5rem;
+          }
+
+          .youtube-programs-watch {
+            margin-top: auto;
+            color: #ea580c;
+            font-size: 0.875rem;
+            font-weight: 700;
+            line-height: 1.25rem;
+            text-decoration: none;
+          }
+
+          .youtube-programs-watch:hover {
+            color: #df360c;
+          }
+
+          @media (min-width: 768px) {
+            .youtube-programs-content {
+              padding-right: 4rem;
+              padding-left: 4rem;
+            }
+
+            .youtube-programs-mic {
+              display: block;
+            }
+
+            .youtube-programs-header {
+              padding-right: 8rem;
+            }
+
+            .youtube-programs-title {
+              font-size: 3rem;
+              line-height: 1;
+            }
+
+            .youtube-programs-grid {
+              grid-template-columns: repeat(3, minmax(0, 1fr));
+              padding: 2rem;
+            }
+          }
+        `}</style>
+        <section className="youtube-programs-content">
+          <div aria-hidden="true" className="youtube-programs-glow youtube-programs-glow-left" />
+          <div aria-hidden="true" className="youtube-programs-glow youtube-programs-glow-right" />
+
+          <div className="youtube-programs-container">
+            <div className="youtube-programs-header">
+              <h2 className="youtube-programs-title">
                 Discover Our Exciting <br />
                 Programs at 8EH Radio ITB
               </h2>
-
-              <div className="flex gap-2">
-                <button className="h-10 w-10 rounded-full border bg-white text-neutral-700 shadow-sm hover:bg-neutral-100">
-                  &lt;
-                </button>
-                <button className="h-10 w-10 rounded-full border bg-white text-neutral-700 shadow-sm hover:bg-neutral-100">
-                  &gt;
-                </button>
-              </div>
             </div>
 
-            {/* Kotak Kuning Tempat 3 Video */}
-            <div className="grid grid-cols-1 gap-6 rounded-3xl bg-gradient-to-b from-[#FFFDF9] to-[#FDEFC6] p-6 shadow-sm md:grid-cols-3 md:p-8">
-
-              {/* Video 1 */}
-              <div className="flex flex-col items-center text-center">
-                <img
-                  src="/thumb-1.jpg"
-                  alt="TerpiKAT dalam Barisan"
-                  className="mb-4 aspect-video w-full rounded-2xl object-cover"
-                />
-                <h3 className="mb-3 text-base font-medium text-neutral-800">
+            <div className="youtube-programs-grid">
+              <div className="youtube-programs-card">
+                <a
+                  href="https://youtu.be/W99bl_SHbhA"
+                  target="_blank"
+                >
+                  <img
+                    src="https://img.youtube.com/vi/W99bl_SHbhA/hqdefault.jpg"
+                    alt="TerpiKAT dalam Barisan"
+                    className="youtube-programs-thumbnail"
+                  />
+                </a>
+                <h3 className="youtube-programs-card-title">
                   TerpiKAT dalam Barisan | CTRL! Coba Tanya Radio Lo! #4
                 </h3>
                 <a
-                  href="https://www.youtube.com/watch?v=GANTI_LINK_1"
+                  href="https://www.youtube.com/watch?v=W99bl_SHbhA"
                   target="_blank"
-                  className="mt-auto text-sm font-bold text-orange-600 hover:underline"
+                  className="youtube-programs-watch"
                 >
                   Watch &gt;
                 </a>
               </div>
 
-              {/* Video 2 */}
-              <div className="flex flex-col items-center text-center">
-                <img
-                  src="/thumb-2.jpg"
-                  alt="Tanpa Jakang & Jahim"
-                  className="mb-4 aspect-video w-full rounded-2xl object-cover"
-                />
-                <h3 className="mb-3 text-base font-medium text-neutral-800">
+              <div className="youtube-programs-card">
+                <a
+                  href="https://youtu.be/2M-4iEnzavk"
+                  target="_blank"
+                >
+                  <img
+                    src="https://img.youtube.com/vi/2M-4iEnzavk/hqdefault.jpg"
+                    alt="Tanpa Jakang & Jahim"
+                    className="youtube-programs-thumbnail"
+                  />
+                </a>
+                <h3 className="youtube-programs-card-title">
                   Tanpa Jakang &amp; Jahim: Si Paling Unik di Lautan Teknik ITB | CTRL! Coba Tanya Radio Lo! #3
                 </h3>
                 <a
-                  href="https://www.youtube.com/watch?v=GANTI_LINK_2"
+                  href="https://www.youtube.com/watch?v=2M-4iEnzavk"
                   target="_blank"
-                  className="mt-auto text-sm font-bold text-orange-600 hover:underline"
+                  className="youtube-programs-watch"
                 >
                   Watch &gt;
                 </a>
               </div>
 
-              {/* Video 3 */}
-              <div className="flex flex-col items-center text-center">
-                <img
-                  src="/thumb-3.jpg"
-                  alt="Jangan Pulang Kampus Terlalu Malam"
-                  className="mb-4 aspect-video w-full rounded-2xl object-cover"
-                />
-                <h3 className="mb-3 text-base font-medium text-neutral-800">
+              <div className="youtube-programs-card">
+                <a
+                  href="https://youtu.be/PgCrH2tLD3M"
+                  target="_blank"
+                >
+                  <img
+                    src="https://img.youtube.com/vi/PgCrH2tLD3M/hqdefault.jpg"
+                    alt="Jangan Pulang Kampus Terlalu Malam"
+                    className="youtube-programs-thumbnail"
+                  />
+                </a>
+                <h3 className="youtube-programs-card-title">
                   Jangan Pulang Kampus Terlalu Malam.... | CTRL! Coba Tanya Radio Lo! #2
                 </h3>
                 <a
-                  href="https://www.youtube.com/watch?v=GANTI_LINK_3"
+                  href="https://www.youtube.com/watch?v=PgCrH2tLD3M"
                   target="_blank"
-                  className="mt-auto text-sm font-bold text-orange-600 hover:underline"
+                  className="youtube-programs-watch"
                 >
                   Watch &gt;
                 </a>
               </div>
-
             </div>
           </div>
         </section>
@@ -164,6 +283,7 @@ export default function ProgramsPage() {
           }  
           .featured-card:hover {
             transform: scale(1.05); 
+            cursor: pointer;
           }
           @media  (max-width: 900px) {
             .featured-grid {
@@ -298,9 +418,9 @@ export default function ProgramsPage() {
                 <div className="hidden group-open:block">
                   <iframe
                     className="aspect-video w-full"
-                    src="https://www.youtube.com/embed/IZvpWoAoPyc?autoplay=1"
+                    src="https://www.youtube.com/embed/IZvpWoAoPyc"
                     title="8EH Radio ITB YouTube Video"
-                    allow="autoplay; encrypted-media; picture-in-picture; web-share"
+                    allow="encrypted-media; picture-in-picture; web-share"
                     allowFullScreen
                   ></iframe>
                 </div>
@@ -314,6 +434,6 @@ export default function ProgramsPage() {
 
 
       <FooterSection />
-    </main >
+    </main>
   )
 }

@@ -1,10 +1,9 @@
 import Image from "next/image";
-<<<<<<< HEAD
 import Navbar from "@/app/components/Navbar";
 import FooterSection from "@/app/components/FooterSection";
 import LearnMoreButton from "./LearnMoreButton";
 
-{/* function SVG buat icon vector */}
+// SVG helpers for the contact section.
 function Icon({ children }) {
   return (
     <svg
@@ -19,26 +18,25 @@ function Icon({ children }) {
     </svg>
   );
 }
-{/* function tambahan buat icon vector stroke dalam path*/}
+
 function Path(props) {
   return (
     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} {...props} />
   );
 }
 
-{/* Icon email */}
 const IconEmail = () => (
   <Icon>
     <Path d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
   </Icon>
 );
-{/* Icon telfon */}
+
 const IconTelfon = () => (
   <Icon>
     <Path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
   </Icon>
 );
-{/* Icon lokasi */}
+
 const IconLokasi = () => (
   <Icon>
     <Path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
@@ -46,10 +44,6 @@ const IconLokasi = () => (
   </Icon>
 );
 
-=======
-import LearnMoreButton from "./LearnMoreButton";
-
->>>>>>> 6926b6c088563d5fc52a793969d274d9003d6efe
 const decorations = [
   { src: "/vstock-aboutus-1.svg", className: "hidden md:block right-[10%] top-8 w-28 -rotate-12" },
   { src: "/vstock-aboutus-2.svg", className: "-right-10 bottom-[12%] w-32 rotate-12 md:-right-12 md:w-52" },
@@ -57,7 +51,6 @@ const decorations = [
   { src: "/vstock-aboutus-4.svg", className: "hidden md:block left-[14%] bottom-12 w-16 -rotate-12" },
 ];
 
-<<<<<<< HEAD
 //icons discover
 const phoneicon = ({ className }) => (
   <svg 
@@ -284,45 +277,5 @@ export default function AboutUsPage() {
       </main>
       <FooterSection />
     </div>
-=======
-function AboutHero() {
-  return (
-    <section className="relative flex min-h-svh items-center justify-center overflow-hidden px-6 text-center text-white bg-[radial-gradient(ellipse_at_50%_40%,#F7931E_0%,#F15A24_40%,#ffffff_85%)]">
-      {decorations.map(({ src, className }) => (
-        <Image
-          key={src}
-          src={src}
-          alt=""
-          aria-hidden="true"
-          width={400}
-          height={400}
-          className={`pointer-events-none absolute z-0 h-auto select-none ${className}`}
-        />
-      ))}
-
-      <div className="relative z-10 max-w-5xl">
-        <h1 className="font-accent text-6xl sm:text-7xl md:text-9xl">
-          8EH Radio ITB
-        </h1>
-        <p className="font-body mt-6 text-base sm:text-lg md:text-xl max-w-2xl mx-auto">
-          Menyatukan komunitas ITB lewat konten yang seru, kreativitas tanpa batas, dan kolaborasi di dunia media.
-        </p>
-        <div className="mt-8 flex justify-center">
-          <LearnMoreButton />
-        </div>
-      </div>
-    </section>
-  );
-}
-
-export default function AboutUsPage() {
-  return (
-    <main>
-      <AboutHero />
-      <section id="our-journey" className="flex h-screen items-center justify-center">
-        Test
-      </section>
-    </main>
->>>>>>> 6926b6c088563d5fc52a793969d274d9003d6efe
   );
 }

@@ -1,3 +1,5 @@
+"use client";
+
 import React from "react";
 
 export default function HeroPrograms() {
@@ -70,7 +72,19 @@ export default function HeroPrograms() {
 
         <div className="pt-2 flex flex-wrap items-center justify-center gap-4">
           <a
-            href="#programs-list"
+            href="#our-programs"
+            onClick={(event) => {
+              const target = document.getElementById("our-programs");
+
+              if (target) {
+                event.preventDefault();
+                target.scrollIntoView({
+                  behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+                    ? "auto"
+                    : "smooth",
+                });
+              }
+            }}
             className="group inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-neutral-900 hover:bg-orange-600 text-white text-sm sm:text-base font-medium shadow-lg shadow-neutral-900/15 hover:shadow-orange-600/25 transition-all duration-300"
           >
             <span>Jelajahi Program</span>

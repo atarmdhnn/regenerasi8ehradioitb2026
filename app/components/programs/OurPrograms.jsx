@@ -4,6 +4,7 @@ export default function OurPrograms() {
       <style>{`
         .program-section {
           padding: 24px;
+          margin: 0px 0px 0px 76px;
         }
 
         .program-header {
@@ -11,13 +12,15 @@ export default function OurPrograms() {
         }
 
         .program-subjudul {
-          font-weight: bold;
-          font-size: 14px;
+          font-weight: 500;
+          font-size: 22px;
           margin: 0;
         }
 
         .program-judul-utama {
-          font-size: 36px;
+          font-size: 3.5rem;
+          font-family: var(--font-instrument-serif), serif;
+          font-weight: 500;
           margin: 8px 0 0 0;
         }
 
@@ -39,23 +42,29 @@ export default function OurPrograms() {
         .program-tombol:hover {
           background: #e8562a;
           color: white;
-          cursor: pointer;
         }
 
         .program-daftar {
           display: flex;
           gap: 16px;
           overflow-x: auto;
+          height: 280px;
+          padding; 20px;
+          align-content: center;
+          justify-content: flex-start;
+          align-items: center;
+          justify-items: center;
         }
 
         .program-kotak {
           flex-shrink: 0;
           width: 400px;
           max-width: 400px;
+          height: 230px;
           padding: 24px;
-          background: linear-gradient(135deg, #fef3ec, #f5a623);
-          border: 2px solid #e8562a;
-          border-radius: 16px;
+          background: linear-gradient(180deg, #fffbe2, #fff29e);
+          border: 1px solid #e4e4e4a6;
+          border-radius: 18px;
           text-align: center;
           box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
           transition: all 0.3s;
@@ -75,22 +84,25 @@ export default function OurPrograms() {
 
         .program-kotak h2 {
           margin: 0 0 8px 0;
-          font-size: 20px;
+          font-size: 24px;
+          font-weight: 600;
+          font-family: var(--font-instrument-serif), serif;
+          background-image: linear-gradient(90deg, #cc220b, #f0681a);
+          -webkit-background-clip: text;
+          color: transparent;
+          display: inline-block;
         }
 
         .program-kotak p {
           margin: 0;
           line-height: 1.6;
+          font-family: var(--font-plus-jakarta-sans), sans-serif;
         }
       `}</style>
 
       <div className="program-header">
-        <p className="program-subjudul">PROGRAM SIARAN</p>
-        <h1 className="program-judul-utama">Our Programs</h1>
-        <div className="program-tombol-area">
-          <button type="button" className="program-tombol"></button>
-          <button type="button" className="program-tombol"></button>
-        </div>
+        <p className="program-subjudul">Explore 8EH Radio ITB</p>
+        <h1 className="program-judul-utama">Cakru 32 R32ON's Programs</h1>
       </div>
 
       <div className="program-daftar">
