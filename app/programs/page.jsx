@@ -26,10 +26,10 @@ export default function ProgramsPage() {
       margin: 0 auto;
       padding: 20px;
       background: linear-gradient (#ff7000, #ffee00, #ff5000);
-      }
-      </style>
-      
-      </section> 
+      `}
+        </style>
+
+      </section>
 
       <section className="featured-programs">
         <style>{`
@@ -194,5 +194,5 @@ export default function ProgramsPage() {
 
         <FooterSection />
     </main >
-  );
+  )
 }
