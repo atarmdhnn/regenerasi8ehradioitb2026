@@ -98,8 +98,11 @@ export default function AboutUsPage() {
         </section>
 
 {/*TIMELINE SECTION*/}
-        <section id="our-journey" className="flex h-screen items-center justify-center">
-          <div className="w-full max-w-2x1 text-center">
+        <section id="our-journey" className="grid min-h-screen w-full grid-cols-1 items-center gap-12 px-6 py-20 md:grid-cols-2 md:px-16">
+          <div> 
+            {/*BUAT GAMBAR*/}
+          </div>
+          <div className="w-full max-w-x1 text-left">
             <h2 className="font-accent text-4xl md:text-5xl font-bold tracking-wide text-gray-900">
               Our Journey
             </h2>
