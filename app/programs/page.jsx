@@ -18,6 +18,8 @@ export default function ProgramsPage() {
       <section className="deretan-video w-full bg-[#FEFBF8] px-6 py-10 md:px-12 Lg:px-20">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-8 md:flex-row">
 
+          {/* Center Content */}
+
         </div>
 
 
