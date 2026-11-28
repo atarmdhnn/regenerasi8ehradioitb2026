@@ -1,9 +1,49 @@
-"use client";
-
 import Image from "next/image";
 import Navbar from "@/app/components/Navbar";
 import FooterSection from "@/app/components/FooterSection";
 import LearnMoreButton from "./LearnMoreButton";
+
+{/* function SVG buat icon vector */}
+function Icon({ children }) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke="currentColor"
+      className="w-6 h-6"
+      aria-hidden="true"
+    >
+      {children}
+    </svg>
+  );
+}
+{/* function tambahan buat icon vector stroke dalam path*/}
+function Path(props) {
+  return (
+    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} {...props} />
+  );
+}
+
+{/* Icon email */}
+const IconEmail = () => (
+  <Icon>
+    <Path d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+  </Icon>
+);
+{/* Icon telfon */}
+const IconTelfon = () => (
+  <Icon>
+    <Path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+  </Icon>
+);
+{/* Icon lokasi */}
+const IconLokasi = () => (
+  <Icon>
+    <Path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+    <Path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+  </Icon>
+);
 
 const decorations = [
   { src: "/vstock-aboutus-1.svg", className: "hidden md:block right-[10%] top-8 w-28 -rotate-12" },
@@ -32,12 +72,9 @@ const discover8eh = [
 ];
 
 export default function AboutUsPage() {
-  const [activeIndex, setActiveIndex] = useState(0);
-  const active = timelineData[activeIndex];
   return (
     <div className="min-h-screen bg-white">
       <Navbar />
-
       <main>
 
         {/* TODO: Bangun ulang halaman "About Us" di sini. */}
@@ -60,8 +97,53 @@ export default function AboutUsPage() {
           </div>
         </section>
 
+{/*TIMELINE SECTION*/}
         <section id="our-journey" className="flex h-screen items-center justify-center">
-          Test
+          <div className="w-full max-w-2x1 text-center">
+            <h2 className="font-accent text-4xl md:text-5xl font-bold tracking-wide text-gray-900">
+              Our Journey
+            </h2>
+            <p className="mt-2 font-serif text 3-1 text-red-600">
+              Passion for Campus Broadcasting
+            </p>
+            <div className="mt-8 flex flex-wrap justify-center gap-x-6">
+              <input type="radio" name="year" id="y1963" className="peer/a sr-only" defaultChecked />
+              <label htmlFor="y1963" className="cursor-pointer rounded-full bg-red-600 px-6 py-3 font-bold text-white peer-checked/a:bg-red-800 peer-focus-visible/a:ring-4">
+              1963
+              </label>
+
+              <input type="radio" name="year" id="y1978" className="peer/b sr-only" defaultChecked />
+              <label htmlFor="y1978" className="cursor-pointer rounded-full bg-red-600 px-6 py-3 font-bold text-white peer-checked/a:bg-red-800 peer-focus-visible/a:ring-4">
+              1978
+              </label>
+
+              <input type="radio" name="year" id="y1999" className="peer/c sr-only" defaultChecked />
+              <label htmlFor="y1999" className="cursor-pointer rounded-full bg-red-600 px-6 py-3 font-bold text-white peer-checked/a:bg-red-800 peer-focus-visible/a:ring-4">
+              1999
+              </label>
+
+              <input type="radio" name="year" id="y2026" className="peer/d sr-only" defaultChecked />
+              <label htmlFor="y2026" className="cursor-pointer rounded-full bg-red-600 px-6 py-3 font-bold text-white peer-checked/a:bg-red-800 peer-focus-visible/a:ring-4">
+              2026
+              </label>
+
+              <p className="mt-8 hidden w-full text-lg leading-loose text-gray-800 peer-checked/a:block">
+              Pada 20 Mei 1963, 8EH resmi didirikan oleh mahasiswa Teknik Elektro ITB sebagai radio komunitas eksperimental. Menggunakan pemancar bekas Angkatan Laut Jepang, mereka mendapatkan call sign "8EH" dari ITU dan menjadi radio FM kedua di Indonesia setelah RRI.
+              </p>
+
+              <p className="mt-8 hidden w-full text-lg leading-loose text-gray-800 peer-checked/b:block">
+              Pada 21 Januari 1978, setelah menjadi corong utama pergerakan mahasiswa, terutama siaran Buku Putih Perjuangan Mahasiswa. Stasiun ini disegel oleh Kopkamtib Jawa Barat, terkait aktivitas kritis terhadap pemerintah Orde Baru. Siaran dihentikan sejak awal 1980-an, di saat 8EH dianggap berbahaya sebagai medium perjuangan mahasiswa.
+              </p>
+
+              <p className="mt-8 hidden w-full text-lg leading-loose text-gray-800 peer-checked/c:block">
+              Setelah vakum selama hampir dua dekade, 8EH kembali mengudara pada 31 Desember 1999. Mulai saat itu, formatnya berkembang menjadi radio komunitas "edutainment", mengudara di 107.9 FM dan streaming online.
+              </p>
+
+              <p className="mt-8 hidden w-full text-lg leading-loose text-gray-800 peer-checked/d:block">
+              8EH Radio ITB memperluas fokusnya dari sekadar radio konvensional menjadi platform konten dan media, dan juga mengudara secara daring di situs 8ehradioitb.com. 8EH Radio ITB terus berinovasi dan bertransformasi agar selalu relevan dengan perkembangan zaman, memperkuat posisinya sebagai unit yang bergerak aktif di bidang media.
+              </p>
+            </div>
+          </div>
         </section>
 
 
@@ -239,7 +321,6 @@ export default function AboutUsPage() {
         </div>
       </section>
       </main>
-
       <FooterSection />
     </div>
   );
