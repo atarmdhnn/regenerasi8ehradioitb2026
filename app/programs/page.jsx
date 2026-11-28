@@ -26,15 +26,22 @@ export default function ProgramsPage() {
       margin: 0 auto;
       padding: 20px;
       background: linear-gradient (#ff7000, #ffee00, #ff5000);
+<<<<<<< HEAD
       `}
         </style>
 
       </section>
+=======
+      }
+      `}</style>
+      
+      </section> 
+>>>>>>> 309e67c9ec7b0728fd35c03432f903d0900650e1
 
       <section className="featured-programs">
         <style>{`
-          .featured - programs {
-            font - family: var(--font-plus-jakarta-sans), sans-serif;
+          .featured-programs {
+          font-family: var(--font-plus-jakarta-sans), sans-serif;
           padding: 60px;
           justify-content: center;
           background-image:
@@ -46,61 +53,60 @@ export default function ProgramsPage() {
 
           .featured-container {
             margin: 0 auto;
-          justify-content: center;
+            justify-content: center;
             }
           .featured-container h2 {
             text - align: center;
-          font-family: var(--font-instrument-serif), serif;
-          font-size: 2.75rem;
-          font-weight: 400;
-          margin: 0 0 3.5rem 0;
-          color: #f8f8f8;
+            font-family: var(--font-instrument-serif), serif;
+            font-size: 2.75rem;
+            font-weight: 400;
+            margin: 0 0 3.5rem 0;
+            color: #f8f8f8;
             }
           .featured-grid {
             display: grid;
-          grid-template-columns: repeat(3, auto);
-          gap: 32px;
-          align-items: center;
-          gap: 32px;
-          justify-items: center;
-          place-content: center;
-            }
+            grid-template-columns: repeat(3, auto);
+            gap: 32px;
+            align-items: center;
+            gap: 32px;
+            justify-items: center;
+            place-content: center;
+          }
 
           /* card base buat anaura */
-          .featured-card {
-            aspect - ratio: 3/4;
-          width: 244px;
-          border-radius: 18px;
-          background: rgba(255, 255, 255, 0.06);
-          border: 2px dashed rgba(255, 255, 255, 0.25);
-          align-items: center;
-          justify-items: center;
-          display: flex;
-          justify-content: center;
-          color: rgba(255, 255, 255, 0.6);
-          font-size: 0.95rem;
-          box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
-          transition: all 0.21s ease-in-out;
-            }
+          .featured-card { 
+            aspect-ratio: 3/4;
+            width: 244px;
+            border-radius: 18px;
+            background: rgba(255, 255, 255, 0.06);
+            align-items: center;
+            justify-items: center;
+            display: flex;
+            justify-content: center;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.95rem;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+            transition: all 0.21s ease-in-out;
+          }  
           .featured-card:hover {
             transform: scale(1.05); 
-            }
+          }
           @media  (max-width: 900px) {
-              .featured - grid {
-            grid - template - columns: repeat(2, auto);
-          gap: 28px;
-          max-width: 360px;
-          margin: 0 auto;
-              }
-            }
-          @media  (max-width: 600px) {
-              .featured - grid {
-            grid - template - columns: 1fr;
-          max-width: 360px;
-          margin: 0 auto;
-              }
+            .featured-grid {
+              grid-template-columns: repeat(2, auto);
+              gap: 28px;
+              max-width: 360px;
+              margin: 0 auto;
             }
           }
+          @media  (max-width: 600px) {
+            .featured-grid {
+              grid-template - columns: 1fr;
+              max-width: 360px;
+              margin: 0 auto;
+            }
+          }
+        }
         `}</style>
         <style>{`
         .featured-card {
@@ -116,9 +122,50 @@ export default function ProgramsPage() {
           display: block;
         }
       `}</style>
+      <div className="featured-container">
+        <h2>8EH's Featured Programs</h2>
+        <div className="featured-grid">
+          <a
+            href="https://www.instagram.com/p/DKCKgOjyM9p/?lqvp=MW1yNnU5OXkxMTFhNw=="
+            target="_blank"
+            rel="noopener noreferrer"
+            className="featured-card"
+          >
+            <img
+              src="/public\featured-programs/6GET2GETHER.jpg"
+              alt="Get2gether Dulu vs Sekarang"
+            />
+          </a>
 
-        <section className="join-us w-full bg-[#FEFBF8] px-6 py-10 md:px-12 lg:px-20">
-          <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-8 md:flex-row">
+          <a
+            href="https://www.instagram.com/p/DL4t269Jt-B/?bqrl=amp1OWRuOGczeml5"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="featured-card"
+          >
+            <img
+              src="/public\featured-programs/CTRL.jpg"
+              alt="CTRL!"
+            />
+          </a>
+
+          <a
+            href="https://www.instagram.com/p/DMKN7O0pgbx/?knvt=aGZzbXhueDJvN3l6"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="featured-card"
+          >
+            <img
+              src="/public\featured-programs/KUMAL.jpg"
+              alt="KUMAL"
+            />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section className="join-us w-full bg-[#FEFBF8] px-6 py-10 md:px-12 lg:px-20">
+        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-8 md:flex-row">
 
             {/* Left Content */}
             <div className="w-full flex-1 text-center md:text-left">
