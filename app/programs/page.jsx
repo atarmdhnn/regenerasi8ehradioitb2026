@@ -320,7 +320,7 @@ export default function ProgramsPage() {
           <h2>8EH's Featured Programs</h2>
           <div className="featured-grid">
             <a
-              href="https://www.instagram.com/p/DKCKgOjyM9p/?lqvp=MW1yNnU5OXkxMTFhNw=="
+              href="https://www.instagram.com/p/DKCKgOjyM9p/"
               target="_blank"
               rel="noopener noreferrer"
               className="featured-card"
@@ -332,7 +332,7 @@ export default function ProgramsPage() {
             </a>
 
             <a
-              href="https://www.instagram.com/p/DL4t269Jt-B/?bqrl=amp1OWRuOGczeml5"
+              href="https://www.instagram.com/p/DL4t269Jt-B/"
               target="_blank"
               rel="noopener noreferrer"
               className="featured-card"
@@ -344,7 +344,7 @@ export default function ProgramsPage() {
             </a>
 
             <a
-              href="https://www.instagram.com/p/DMKN7O0pgbx/?knvt=aGZzbXhueDJvN3l6"
+              href="https://www.instagram.com/p/DMKN7O0pgbx/"
               target="_blank"
               rel="noopener noreferrer"
               className="featured-card"
