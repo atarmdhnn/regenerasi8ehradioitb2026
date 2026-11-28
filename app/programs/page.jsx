@@ -45,15 +45,15 @@ export default function ProgramsPage() {
           .featured-container {
             margin: 0 auto;
             justify-content: center;
-            }
+          }
           .featured-container h2 {
-            text - align: center;
+            text-align: center;
             font-family: var(--font-instrument-serif), serif;
             font-size: 2.75rem;
             font-weight: 400;
             margin: 0 0 3.5rem 0;
             color: #f8f8f8;
-            }
+          }
           .featured-grid {
             display: grid;
             grid-template-columns: repeat(3, auto);
