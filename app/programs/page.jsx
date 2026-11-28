@@ -112,8 +112,48 @@ export default function ProgramsPage() {
           display: block;
         }
       `}</style>
+      <div className="featured-container">
+        <h2>Featured Programs</h2>
+        <div className="featured-grid">
+          <a
+            href="https://www.instagram.com/p/DKCKgOjyM9p/?lqvp=MW1yNnU5OXkxMTFhNw=="
+            target="_blank"
+            rel="noopener noreferrer"
+            className="featured-card"
+          >
+            <img
+              src="/featured programs/8GET2GETHER.jpg"
+              alt="Get2gether Dulu vs Sekarang"
+            />
+          </a>
 
-<<<<<<< HEAD
+          <a
+            href="https://www.instagram.com/p/DL4t269Jt-B/?bqrl=amp1OWRuOGczeml5"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="featured-card"
+          >
+            <img
+              src="/featured programs/CTRL.jpg"
+              alt="CTRL!"
+            />
+          </a>
+
+          <a
+            href="https://www.instagram.com/p/DMKN7O0pgbx/?knvt=aGZzbXhueDJvN3l6"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="featured-card"
+          >
+            <img
+              src="/featured programs/KUMAL.jpg"
+              alt="KUMAL"
+            />
+            </a>
+          </div>
+        </div>
+      </section>
+      
       <section className="join-us w-full bg-[#FEFBF8] px-6 py-10 md:px-12 lg:px-20">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-8 md:flex-row">
 
@@ -187,50 +227,6 @@ export default function ProgramsPage() {
 
         </div>
       </section>
-
-=======
-      <div className="featured-container">
-        <h2>Featured Programs</h2>
-        <div className="featured-grid">
-          <a
-            href="https://www.instagram.com/p/DKCKgOjyM9p/?lqvp=MW1yNnU5OXkxMTFhNw=="
-            target="_blank"
-            rel="noopener noreferrer"
-            className="featured-card"
-          >
-            <img
-              src="/featured programs/8GET2GETHER.jpg"
-              alt="Get2gether Dulu vs Sekarang"
-            />
-          </a>
-
-          <a
-            href="https://www.instagram.com/p/DL4t269Jt-B/?bqrl=amp1OWRuOGczeml5"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="featured-card"
-          >
-            <img
-              src="/featured programs/CTRL.jpg"
-              alt="CTRL!"
-            />
-          </a>
-
-          <a
-            href="https://www.instagram.com/p/DMKN7O0pgbx/?knvt=aGZzbXhueDJvN3l6"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="featured-card"
-          >
-            <img
-              src="/featured programs/KUMAL.jpg"
-              alt="KUMAL"
-            />
-            </a>
-          </div>
-        </div>
-      </section>
->>>>>>> 6926b6c088563d5fc52a793969d274d9003d6efe
 
       <FooterSection />
     </main>
