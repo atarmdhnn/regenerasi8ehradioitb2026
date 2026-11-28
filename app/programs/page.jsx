@@ -15,17 +15,17 @@ export default function ProgramsPage() {
 
       </section>
 
-      <section className="Youtube-Programms">
-        <style>{`
+      <section className="Youtube-Programs">
+      <style>{`
       .Youtube-Programs {
-      font-family: Arial, sans-serif:
-      background-color: #ffa600
+        font-family: Arial, sans-serif:
+        background-color: #ffa600
       }
       .kotak
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 20px;
-      background: linear-gradient (#ff7000, #ffee00, #ff5000);
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+        background: linear-gradient (#ff7000, #ffee00, #ff5000);
       }
       `}</style>
       
