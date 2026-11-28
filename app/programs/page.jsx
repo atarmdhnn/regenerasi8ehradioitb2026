@@ -68,7 +68,6 @@ export default function ProgramsPage() {
               width: 244px;
               border-radius: 18px;
               background: rgba(255, 255, 255, 0.06);
-              border: 2px dashed rgba(255, 255, 255, 0.25);
               align-items: center;
               justify-items: center;
               display: flex;
@@ -113,7 +112,7 @@ export default function ProgramsPage() {
         }
       `}</style>
       <div className="featured-container">
-        <h2>Featured Programs</h2>
+        <h2>8EH's Featured Programs</h2>
         <div className="featured-grid">
           <a
             href="https://www.instagram.com/p/DKCKgOjyM9p/?lqvp=MW1yNnU5OXkxMTFhNw=="
@@ -122,7 +121,7 @@ export default function ProgramsPage() {
             className="featured-card"
           >
             <img
-              src="/featured programs/8GET2GETHER.jpg"
+              src="/public\featured-programs/6GET2GETHER.jpg"
               alt="Get2gether Dulu vs Sekarang"
             />
           </a>
@@ -134,7 +133,7 @@ export default function ProgramsPage() {
             className="featured-card"
           >
             <img
-              src="/featured programs/CTRL.jpg"
+              src="/public\featured-programs/CTRL.jpg"
               alt="CTRL!"
             />
           </a>
@@ -146,14 +145,14 @@ export default function ProgramsPage() {
             className="featured-card"
           >
             <img
-              src="/featured programs/KUMAL.jpg"
+              src="/public\featured-programs/KUMAL.jpg"
               alt="KUMAL"
             />
             </a>
           </div>
         </div>
       </section>
-      
+
       <section className="join-us w-full bg-[#FEFBF8] px-6 py-10 md:px-12 lg:px-20">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-8 md:flex-row">
 
