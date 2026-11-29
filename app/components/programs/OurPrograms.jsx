@@ -13,51 +13,61 @@ const JARAK = 32;
 const programs = [
   {
     nomor: "Tim Siaran 1",
+    logo: "/logo-program-32/logo-tim1.png",
     judul: "KeSSemSem: Kisah Emosi Seputar SukaSukaan",
     isi: "Mengupas problematika perasaan mahasiswa dalam kisah romansa dan mengajak audiens untuk menginvestigasinya secara objektif.",
   },
   {
     nomor: "Tim Siaran 2",
+    logo: "/logo-program-32/logo-tim2.png",
     judul: "PAP: Perasaan Aku, Perasaan Kamu",
     isi: "membahas perbedaan kisah percintaan zaman dulu dan sekarang, mulai dari bagaimana cara ber-PDKT, mengungkapkan perasaan, hingga masa dating",
   },
   {
     nomor: "Tim Siaran 3",
+    logo: "/logo-program-32/logo-tim3.png",
     judul: "Spill the ITeaB",
     isi: "Membahas mengenai hal-hal yang belum diketahui kebenarannya selama berkuliahi di ITB",
   },
   {
     nomor: "Tim Siaran 4",
+    logo: "/logo-program-32/logo-tim4.png",
     judul: "SKS! Suka, Kaget, Susah",
     isi: "Mengangkat kisah mahasiswa & alumni ITB yang IPK-nya pas-pasan, tapi hidupnya tetap jalan bahkan sukses.",
   },
   {
     nomor: "Tim Siaran 5",
+    logo: "/logo-program-32/logo-tim5.png",
     judul: "BEATS! (BEhind the hiTS)",
     isi: "Membahas perjalanan sebuah lagu dan kilas dibalik lagu lagu Viral, mulai dari produksi, aransemen hingga pesan tersirat yang dibawakan",
   },
   {
     nomor: "Tim Siaran 6",
+    logo: "/logo-program-32/logo-tim6.png",
     judul: "Lalu: Lain Waktu Lain Lagu",
     isi: "Program siaran yang membahas tren musik dari berbagai dekade yang bertujuan untuk mengajak pendengar bernostalgia dan melihat kembali tren musik yang hits pada masanya",
   },
   {
     nomor: "Tim Siaran 7",
+    logo: "/logo-program-32/logo-tim7.png",
     judul: "MANTRA: Misteri Antar Tradisi",
     isi: "Mengulik berbagai tradisi, budaya dan adat istiadat di Nusantara, khususnya mengenai kepercayaan, benda pusaka, hingga kebiasaan adat yang masih menjadi misteri. Setiap episode/siaran membahas tradisi unik dari daerah tertentu, mulai dari latar belakang, pelaksanaan hingga kepercayaan yang masih dipegang.",
   },
   {
     nomor: "Tim Siaran 8",
+    logo: "/logo-program-32/logo-tim8.png",
     judul: "Malam! Mereka Ada Dalam Kelam",
     isi: "Program siaran yang membahas kisah-kisah horror nyata dari zaman dulu (sebelum era digital yang masif) yang dapat berupa cerita horor rakyat, pengalaman nyata seseorang, dan lainnya",
   },
   {
     nomor: "Tim Siaran 9",
+    logo: "/logo-program-32/logo-tim9.png",
     judul: "Investig8",
     isi: "Membahas kasus kriminal kisah nyata dengan 8 fakta menarik dari kasus tersebut",
   },
   {
     nomor: "Tim Siaran 10",
+    logo: "/logo-program-32/logo-tim10.png",
     judul: "CASE : Criminal Archive's & Secret Evidence's",
     isi: "Membahas kasus-kasus kriminal dengan pelaku wanita sekaligus membahas faktor psikologis didalamnya.",
   },
@@ -94,7 +104,7 @@ export default function OurPrograms() {
 
         .ourprog-section {
           /* Jarak awal dari sisi kiri: slider dan judul mulai agak ke tengah */
-          --ourprog-inset: clamp(20px, 15%, 280px);
+          --ourprog-inset: clamp(20px, 8%, 280px);
           font-family: "Plus Jakarta Sans", system-ui, sans-serif;
           background: transparent;
           padding: ${px(24)} 0;
@@ -209,6 +219,14 @@ export default function OurPrograms() {
           margin: 0 0 ${px(10)} 0;
         }
 
+        .ourprog-logo {
+          width: 100%;
+          max-width: ${px(180)};
+          height: ${px(100)};
+          margin: 0 auto ${px(12)};
+          object-fit: contain;
+        }
+
         /* Judul program: sans tebal berwarna merah tua, dengan garis kecil di bawahnya */
         .ourprog-kotak h2 {
           margin: 0;
@@ -304,6 +322,12 @@ export default function OurPrograms() {
             onMouseLeave={() => setAktif(null)}
             onClick={() => setAktif(aktif === i ? null : i)}
           >
+            <img
+              className="ourprog-logo"
+              src={p.logo}
+              alt={`${p.judul} logo`}
+              loading="lazy"
+            />
             <p className="ourprog-nomor">{p.nomor}</p>
             <h2>{p.judul}</h2>
 
