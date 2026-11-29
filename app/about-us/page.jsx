@@ -81,17 +81,27 @@ const decorations = [
 
 //icons discover
 const phoneicon = ({ className }) => (
+  <svg 
+  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className={className}>
+  <path d="M10.5 18.75a.75.75 0 0 0 0 1.5h3a.75.75 0 0 0 0-1.5h-3Z" />
+  <path fillRule="evenodd" d="M8.625.75A3.375 3.375 0 0 0 5.25 4.125v15.75a3.375 3.375 0 0 0 3.375 3.375h6.75a3.375 3.375 0 0 0 3.375-3.375V4.125A3.375 3.375 0 0 0 15.375.75h-6.75ZM7.5 4.125C7.5 3.504 8.004 3 8.625 3H9.75v.375c0 .621.504 1.125 1.125 1.125h2.25c.621 0 1.125-.504 1.125-1.125V3h1.125c.621 0 1.125.504 1.125 1.125v15.75c0 .621-.504 1.125-1.125 1.125h-6.75A1.125 1.125 0 0 1 7.5 19.875V4.125Z" clipRule="evenodd" />
+</svg>
+);
+
+//icon discover card 2 (Production Excellence)
+const radioicon = ({ className }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
+    fill="none"
     viewBox="0 0 24 24"
-    fill="currentColor"
-    className="size-6"
+    strokeWidth={1.5}
+    stroke="currentColor"
+    className={className || "size-6"}
   >
-    <path d="M10.5 18.75a.75.75 0 0 0 0 1.5h3a.75.75 0 0 0 0-1.5h-3Z" />
     <path
-      fillRule="evenodd"
-      d="M8.625.75A3.375 3.375 0 0 0 5.25 4.125v15.75a3.375 3.375 0 0 0 3.375 3.375h6.75a3.375 3.375 0 0 0 3.375-3.375V4.125A3.375 3.375 0 0 0 15.375.75h-6.75ZM7.5 4.125C7.5 3.504 8.004 3 8.625 3H9.75v.375c0 .621.504 1.125 1.125 1.125h2.25c.621 0 1.125-.504 1.125-1.125V3h1.125c.621 0 1.125.504 1.125 1.125v15.75c0 .621-.504 1.125-1.125 1.125h-6.75A1.125 1.125 0 0 1 7.5 19.875V4.125Z"
-      clipRule="evenodd"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      d="m3.75 7.5 16.5-4.125M12 6.75c-2.708 0-5.363.224-7.948.655C2.999 7.58 2.25 8.507 2.25 9.574v9.176A2.25 2.25 0 0 0 4.5 21h15a2.25 2.25 0 0 0 2.25-2.25V9.574c0-1.067-.75-1.994-1.802-2.169A48.329 48.329 0 0 0 12 6.75Zm-1.683 6.443-.005.005-.006-.005.006-.005.005.005Zm-.005 2.127-.005-.006.005-.005.005.005-.005.005Zm-2.116-.006-.005.006-.006-.006.005-.005.006.005Zm-.005-2.116-.006-.005.006-.005.005.005-.005.005ZM9.255 10.5v.008h-.008V10.5h.008Zm3.249 1.88-.007.004-.003-.007.006-.003.004.006Zm-1.38 5.126-.003-.006.006-.004.004.007-.006.003Zm.007-6.501-.003.006-.007-.003.004-.007.006.004Zm1.37 5.129-.007-.004.004-.006.006.003-.004.007Zm.504-1.877h-.008v-.007h.008v.007ZM9.255 18v.008h-.008V18h.008Zm-3.246-1.87-.007.004L6 16.127l.006-.003.004.006Zm1.366-5.119-.004-.006.006-.004.004.007-.006.003ZM7.38 17.5l-.003.006-.007-.003.004-.007.006.004Zm-1.376-5.116L6 12.38l.003-.007.007.004-.004.007Zm-.5 1.873h-.008v-.007h.008v.007ZM17.25 12.75a.75.75 0 1 1 0-1.5.75.75 0 0 1 0 1.5Zm0 4.5a.75.75 0 1 1 0-1.5.75.75 0 0 1 0 1.5Z"
     />
   </svg>
 );
@@ -104,6 +114,13 @@ const discover8eh = [
     title: "Creative Content Hub",
     description:
       "Sebagai radio mahasiswa pertama di ITB, 8EH Radio hadir untuk menghadirkan konten yang tidak hanya menghibur, tapi juga menggugah pikiran dan menyuarakan aspirasi kampus.",
+  },
+  {
+    num: 2,
+    icon: radioicon,
+    title: "Production Excellence",
+    description:
+      "Di balik program siaran kami, ada proses panjang dan seru yang dijalani oleh para Kru. Mulai dari konsep hingga on-air yang profesional.",
   },
 ];
 
@@ -309,30 +326,48 @@ export default function AboutUsPage() {
         </section>
 
         {/* Bagian discover */}
-        <section className="py-20 px-6">
-          <div className="max-w-6xl mx auto">
-            <h2 className="text-3xl font-bold text-center mb-12">
+        <section className="py-20 px-6 bg-gradient-to-b from-red-200 via-orange-200 to-yellow-100">
+          <div className="max-w-6xl mx-auto">
+
+            <h2 className="text-4xl font-bold text-center mb-8">
               Discover the vibrant world of 8EH Radio ITB
-              <div className="grid grid=cols-1 md:grid-cols-3 gap-8">
+            </h2>
+
+            <p className="text-center max-w-4xl text-black-600 text-lg mx-auto mb-12">
+              Dari konten kreatif hingga siaran interaktif, temukan berbagai program menarik yang kami tawarkan.
+            </p>
+
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+
                 {discover8eh.map((card) => {
                   const Icon = card.icon;
 
                   return (
                     <div
                       key={card.num}
-                      className="p-8 rounded-2xl border-gray-200 hover:-translate-y-3 hover:shadow-xl transition-all duration-300"
+                      className="p-8 rounded-3xl border-orange-100 bg-gradient-to-br from-orange-50 via-amber-50 to-yellow-100
+                      hover:-translate-y-3 hover:shadow-xl transition-all duration-300"
                     >
-                      <icon className="w-10 h-10 mb-6 text orange-500" />
-                      <h3 className="text-xl font-bold mb-3">{card.title}</h3>
+                      <div className="flex items-center gap-4 mb-6">
+                        <div className="bg-gradient-to-br from-orange-600 to-yellow-500 p-4 rounded-full shadow-md">
+                          <Icon className="w-7 h-7 text-white" />
+                        </div>
+                      
+                      <h3 className="text-xl font-bold text-black-900">
+                        {card.title}
+                      </h3>
+                    </div> 
 
-                      <p className="text-gray-600">{card.description}</p>
+
+                      <p className="text-base text-gray-600 leading-relaxed">
+                        {card.description}
+                      </p>
                     </div>
                   );
                 })}
               </div>
-            </h2>
-          </div>
-        </section>
+            </div>
+          </section>
 
         {/* Get In Touch. */}
         <section className="relative py-24 bg-gradient-to-b from-white via-yellow-100 to-orange-200">
@@ -398,16 +433,17 @@ export default function AboutUsPage() {
                 </div>
               </div>
             </div>
-            <div className="peta-lokasi">
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.0148092434033!2d107.60949991669142!3d-6.8888290166063415!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e6578d4253e7%3A0x136b7b51bcb1002d!2sSunken%20Court%2C%20ITB!5e0!3m2!1sid!2sid!4v1795771797679!5m2!1sid!2sid"
-                className="w-full h-100"
-                style={{ border: 0 }}
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="strict-origin-when-cross-origin"
-              ></iframe>
-              <style>{`
+          </div>
+          {/* Peta Lokasi. */}
+          <div className="peta-lokasi">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.0148092434033!2d107.60949991669142!3d-6.8888290166063415!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e6578d4253e7%3A0x136b7b51bcb1002d!2sSunken%20Court%2C%20ITB!5e0!3m2!1sid!2sid!4v1795771797679!5m2!1sid!2sid"
+            className="w-full h-100"
+            style={{border: 0}}
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="strict-origin-when-cross-origin">
+            </iframe>
+            <style>{`
               .peta-lokasi {
               margin-top: 48px;
               border-radius: 16px;
@@ -422,7 +458,6 @@ export default function AboutUsPage() {
               }
               `}</style>
             </div>
-          </div>
         </section>
       </main>
       <FooterSection />
