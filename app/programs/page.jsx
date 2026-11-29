@@ -358,22 +358,22 @@ export default function ProgramsPage() {
         </div>
       </section>
 
-      <section className="join-us w-full bg-[#FEFBF8] px-6 py-10 md:px-12 lg:px-20">
+    <section className="join-us w-full bg-[linear-gradient(to_bottom,#FFFFFF_0%,#FCE3DD_50%,#FFFFFF_100%)] px-6 py-10 md:px-12 lg:px-20">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-8 md:flex-row">
 
           {/* Left Content */}
           <div className="w-full flex-1 text-center md:text-left">
 
-            <span className="mb-3 inline-block rounded-full bg-red-100 px-4 py-2 text-sm font-semibold tracking-wide text-red-600">
-              8EH RADIO ITB
+            <span className="mb-3 inline-block rounded-full bg-[#FCE8E2] px-4 py-2 text-sm font-semibold tracking-wide text-[#D94B2B]">
+              RADIO 32 ON
             </span>
 
-            <h2 className="mb-4 text-3xl font-bold text-[#222222] md:text-4xl lg:text-5xl">
-              Join Us on <span className="italic">YouTube</span>
+            <h2 className="mb-4 font-serif text-4xl font-medium tracking-tight text-[#222222] md:text-5xl lg:text-6xl">
+               Join Us <span className="italic text-[#E84B24]">on YouTube</span>
             </h2>
 
-            <p className="mb-6 max-w-xl text-sm leading-6 text-gray-600 md:text-base">
-              Get closer to 8EH Radio ITB! Explore our videos, discover exciting
+            <p className="mb-6 max-w-xl text-sm leading-6 text-[#666666] md:text-base">
+              Get closer to RADIO 32 ON! Explore our videos, discover exciting
               content, and enjoy every moment with us through our YouTube channel.
             </p>
 
@@ -381,12 +381,12 @@ export default function ProgramsPage() {
               href="https://www.youtube.com/@8EHRadioITB"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block rounded-full bg-red-600 px-8 py-3 font-semibold text-white transition hover:bg-red-700"
+              className="inline-block rounded-full bg-[#191919] px-8 py-3 font-semibold text-white transition hover:bg-[#E84B24]"
             >
               Visit Our YouTube
             </a>
 
-            <p className="mt-4 text-sm text-gray-500">
+            <p className="mt-4 text-sm text-[#888888]">
               Stay tuned and be part of our journey!
             </p>
 
@@ -401,7 +401,7 @@ export default function ProgramsPage() {
                 {/* YouTube Image */}
                 <summary className="relative block cursor-pointer list-none">
                   <img
-                    src="/youtube.png"
+                    src="/Logo Cakru 32 Komunal 1.1.png"
                     alt="8EH Radio ITB YouTube"
                     className="w-full object-contain"
                   />
