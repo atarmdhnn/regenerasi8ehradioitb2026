@@ -1,12 +1,20 @@
 import Navbar from "@/app/components/Navbar";
 import FooterSection from "@/app/components/FooterSection";
+<<<<<<< HEAD
+import HeroPrograms from "@/app/components/programs/HeroPrograms";
+=======
 import HeroPrograms from "@/app/components/programs/HeroPrograms"
+>>>>>>> ddd61d6a7cf30412bbf521c5960f28237af4453d
 
 export default function ProgramsPage() {
   return (
     <main className="bg-[#FEFBF8] overflow-x-hidden font-sans">
       <Navbar />
 
+<<<<<<< HEAD
+      <HeroPrograms />
+      {/* Nanti fitur anggota Tim 2 lainnya ditaruh di bawah baris ini */}
+=======
       <section className="hero-programs">
       <HeroPrograms/>
       </section>
@@ -98,6 +106,7 @@ export default function ProgramsPage() {
   </div>
 </section>
 
+>>>>>>> ddd61d6a7cf30412bbf521c5960f28237af4453d
 
       <FooterSection />
     </main>
