@@ -121,6 +121,21 @@ const discover8eh = [
   },
 ];
 
+const discoverDecorations = [
+  {
+    src: "/vstock-3.png",
+    alt: "Dekorasi kiri bawah",
+    className:
+      "-left-16 bottom-4 w-56 md:w-80 opacity-40 pointer-events-none select-none",
+  },
+  {
+    src: "/vstock-4.png",
+    alt: "Dekorasi kanan atas",
+    className:
+      "-right-12 -top-6 w-64 md:w-96 opacity-55 pointer-events-none select-none",
+  },
+];
+
 export default function AboutUsPage() {
   return (
     <div className="min-h-screen bg-white">
@@ -232,8 +247,17 @@ export default function AboutUsPage() {
 
 
         {/* Bagian discover */}
-        <section className="py-20 px-6 bg-gradient-to-b from-red-200 via-orange-200 to-yellow-100">
+        <section className="relative overflow-hidden py-20 px-6 bg-gradient-to-b from-red-200 via-orange-200 to-yellow-100">
+          {discoverDecorations.map((dec, index) => (
+       <img
+         key={index}
+         src={dec.src}
+         alt={dec.alt}
+         className={`absolute ${dec.className}`}
+       />
+     ))}
           <div className="max-w-6xl mx-auto">
+            <div className="relative z-10 max-w-6xl mx-auto">
 
             <h2 className="text-4xl font-bold text-center mb-8">
               Discover the vibrant world of 8EH Radio ITB
