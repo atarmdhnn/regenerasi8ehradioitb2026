@@ -251,12 +251,13 @@ export default function AboutUsPage() {
           {discoverDecorations.map((dec, index) => (
        <img
          key={index}
+
          src={dec.src}
          alt={dec.alt}
          className={`absolute ${dec.className}`}
        />
      ))}
-          <div className="max-w-6xl mx-auto">
+          
             <div className="relative z-10 max-w-6xl mx-auto">
 
             <h2 className="text-4xl font-bold text-center mb-8">
@@ -275,7 +276,7 @@ export default function AboutUsPage() {
                   return (
                     <div
                       key={card.num}
-                      className="p-8 rounded-3xl border-orange-100 bg-gradient-to-br from-orange-50 via-amber-50 to-yellow-100
+                      className=" group p-8 rounded-3xl border-orange-100 bg-gradient-to-br from-orange-50 via-amber-50 to-yellow-100
                       hover:-translate-y-3 hover:shadow-xl transition-all duration-300"
                     >
                       <div className="flex items-center gap-4 mb-6">
@@ -283,7 +284,7 @@ export default function AboutUsPage() {
                           <Icon className="w-7 h-7 text-white" />
                         </div>
                       
-                      <h3 className="text-xl font-bold text-black-900">
+                      <h3 className="text-xl font-bold text-gray-900 transition-colors duration-300 group-hover:text-[#D83A1E]">
                         {card.title}
                       </h3>
                     </div> 
