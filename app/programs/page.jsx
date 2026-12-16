@@ -1,6 +1,6 @@
 import Navbar from "@/app/components/Navbar";
 import FooterSection from "@/app/components/FooterSection";
-import HeroPrograms from "@/app/components/Programs/HeroPrograms";
+import HeroPrograms from "@/app/components/programs/HeroPrograms";
 import OurPrograms from "@/app/components/programs/OurPrograms";
 
 export default function ProgramsPage() {
